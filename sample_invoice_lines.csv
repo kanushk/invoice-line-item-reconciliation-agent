@@ -1,0 +1,4 @@
+invoice_id,service_id,description,amount,currency,expected_demo_result
+DEMO-INV-001,SVC-1001,Monthly service charge,125.00,USD,matched
+DEMO-INV-001,SVC-1002,Usage adjustment,18.50,USD,matched
+DEMO-INV-002,SVC-9999,Monthly service charge,42.00,USD,unmatched_for_review
